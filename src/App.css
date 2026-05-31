@@ -242,6 +242,13 @@ body{
 
 
 /* EDUCATION TIMELINE */
+#education .section-title{
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
 
 .timeline{
   position:relative;

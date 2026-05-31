@@ -195,7 +195,7 @@ function App() {
 
         <span className="year">2019 - 2021</span>
 
-        <p>Army Public School & College Cherat</p>
+        <p>Army Public School & College ,Abbottabad</p>
 
         <p>Marks: 90%</p>
       </div>
